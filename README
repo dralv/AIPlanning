@@ -1,0 +1,4 @@
+#1 - Instalar dependência
+```
+pip install git+https://github.com/remykarem/py2pddl#egg=py2pddl
+```
